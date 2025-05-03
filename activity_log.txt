@@ -8,3 +8,4 @@
 [2025-05-02T18:20:24] Configuration & Initial Commit - Initialize Amazon Sales Power BI repository, import raw Amazon sales CSV dataset. (Commit 8/10)
 [2025-05-02T19:39:10] Configuration & Initial Commit - Initialize Amazon Sales Power BI repository, import raw Amazon sales CSV dataset. (Commit 9/10)
 [2025-05-02T21:00:37] Configuration & Initial Commit - Initialize Amazon Sales Power BI repository, import raw Amazon sales CSV dataset. (Commit 10/10)
+[2025-05-03T09:00:13] Configuration & Initial Commit - Clean and transform sales data in Power Query: fix column data types, handle null values. (Commit 1/13)
