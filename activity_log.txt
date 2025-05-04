@@ -25,3 +25,4 @@
 [2025-05-04T10:05:10] Issue Creation & Setup - Clean and transform sales data in Power Query: fix column data types, handle null values. (Commit 2/12)
 [2025-05-04T11:10:13] Issue Creation & Setup - Clean and transform sales data in Power Query: fix column data types, handle null values. (Commit 3/12)
 [2025-05-04T12:16:13] Issue Creation & Setup - Clean and transform sales data in Power Query: fix column data types, handle null values. (Commit 4/12)
+[2025-05-04T13:21:09] Issue Creation & Setup - Clean and transform sales data in Power Query: fix column data types, handle null values. (Commit 5/12)
