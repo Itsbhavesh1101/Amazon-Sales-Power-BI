@@ -33,3 +33,4 @@
 [2025-05-04T18:49:45] Issue Creation & Setup - Clean and transform sales data in Power Query: fix column data types, handle null values. (Commit 10/12)
 [2025-05-04T19:54:36] Issue Creation & Setup - Clean and transform sales data in Power Query: fix column data types, handle null values. (Commit 11/12)
 [2025-05-04T21:00:02] Issue Creation & Setup - Clean and transform sales data in Power Query: fix column data types, handle null values. (Commit 12/12)
+[2025-05-05T09:00:59] Feature Development & Initial Setup - Initialize Amazon Sales Power BI repository, import raw Amazon sales CSV dataset. (Commit 1/8)
