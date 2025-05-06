@@ -41,3 +41,4 @@
 [2025-05-05T17:34:16] Feature Development & Initial Setup - Initialize Amazon Sales Power BI repository, import raw Amazon sales CSV dataset. (Commit 6/8)
 [2025-05-05T19:17:04] Feature Development & Initial Setup - Initialize Amazon Sales Power BI repository, import raw Amazon sales CSV dataset. (Commit 7/8)
 [2025-05-05T21:00:31] Feature Development & Initial Setup - Initialize Amazon Sales Power BI repository, import raw Amazon sales CSV dataset. (Commit 8/8)
+[2025-05-06T09:00:41] Refactoring & Code Review - Create interactive visual: geographical sales map using custom SVG regional shapes. (Commit 1/13)
