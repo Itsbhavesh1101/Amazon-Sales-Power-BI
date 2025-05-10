@@ -54,3 +54,4 @@
 [2025-05-06T19:00:40] Refactoring & Code Review - Create interactive visual: geographical sales map using custom SVG regional shapes. (Commit 11/13)
 [2025-05-06T20:00:37] Refactoring & Code Review - Create interactive visual: geographical sales map using custom SVG regional shapes. (Commit 12/13)
 [2025-05-06T21:00:15] Refactoring & Code Review - Create interactive visual: geographical sales map using custom SVG regional shapes. (Commit 13/13)
+[2025-05-10T09:00:45] Refactoring & Code Review - Write complex DAX measures: Year-to-Date (YTD) sales and Year-over-Year (YoY) growth. (Commit 1/11)
