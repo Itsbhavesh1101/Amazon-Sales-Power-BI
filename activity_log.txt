@@ -65,3 +65,4 @@
 [2025-05-10T18:36:42] Refactoring & Code Review - Write complex DAX measures: Year-to-Date (YTD) sales and Year-over-Year (YoY) growth. (Commit 9/11)
 [2025-05-10T19:48:17] Refactoring & Code Review - Write complex DAX measures: Year-to-Date (YTD) sales and Year-over-Year (YoY) growth. (Commit 10/11)
 [2025-05-10T21:00:10] Refactoring & Code Review - Write complex DAX measures: Year-to-Date (YTD) sales and Year-over-Year (YoY) growth. (Commit 11/11)
+[2025-05-11T09:00:44] API Integration & Development - Design customer segmentation dashboard tab using RFM analysis groups. (Commit 1/12)
