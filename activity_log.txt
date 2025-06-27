@@ -169,3 +169,4 @@
 [2025-06-23T18:20:24] Pull Request Merge - Create user guide detailing dashboard filters, visuals interpretation, and key KPI metrics. (Commit 8/10)
 [2025-06-23T19:39:17] Pull Request Merge - Create user guide detailing dashboard filters, visuals interpretation, and key KPI metrics. (Commit 9/10)
 [2025-06-23T21:00:22] Pull Request Merge - Create user guide detailing dashboard filters, visuals interpretation, and key KPI metrics. (Branch final commit)
+[2025-06-27T09:00:31] Maintenance & Dependency Upgrade - Update README with dashboard screenshots, key sales insights, and setup instructions. (Commit 1/13)
