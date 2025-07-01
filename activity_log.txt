@@ -209,3 +209,4 @@
 [2025-06-30T18:00:17] Pull Request Merge - Optimize DAX queries, review and shrink data model size to improve reload performance. (Commit 7/9)
 [2025-06-30T19:30:18] Pull Request Merge - Optimize DAX queries, review and shrink data model size to improve reload performance. (Commit 8/9)
 [2025-06-30T21:00:06] Pull Request Merge - Optimize DAX queries, review and shrink data model size to improve reload performance. (Commit 9/9)
+[2025-07-01T09:00:13] Pull Request Merge - Update README with dashboard screenshots, key sales insights, and setup instructions. (Commit 1/15)
